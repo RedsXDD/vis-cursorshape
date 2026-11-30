@@ -2,6 +2,8 @@
 
 mode-dependent terminal cursor shapes for [vis](https://github.com/martanne/vis), like neovim: block in normal mode, bar in insert mode, underline in visual, replace and operator-pending mode
 
+![the cursor as a block in normal mode, a bar in insert mode and an underline in visual mode](screenshots/shapes.png)
+
 ### install
 
 needs a vis build after `0.9` (one with `vis.ui.style_ids` that moves the terminal's own cursor to the primary cursor) and a terminal that understands DECSCUSR (`\e[N q`). on `0.9` it loads as a no-op

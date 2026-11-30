@@ -29,4 +29,8 @@ cursor.shapes[vis.modes.INSERT] = 5 -- blinking bar
 
 resets the terminal cursor to its default (`\e[0 q`) on quit
 
+### flicker
+
+vis's curses build writes each frame in many small pieces, and the cursor this plugin shows follows curses as it draws. a terminal that paints between the pieces shows the cursor for a moment in the line numbers or the git signs, most often while moving up and down, when every relative number changes. [`patches/sync_output.patch`](patches/sync_output.patch) makes vis send each frame as one synchronized update (DEC mode 2026), which terminals that support it (ghostty, kitty, wezterm, foot, alacritty) show only once it's whole. [vis-plugins-w0x7y](https://github.com/w0x7y/vis-plugins-w0x7y)'s arch package and gentoo overlay build vis with it
+
 _license: [mit](./LICENSE)_

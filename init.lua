@@ -25,7 +25,7 @@ end
 
 -- Stops painting the cursor cell. Every redraw, since :set theme redefines it
 vis.events.subscribe(vis.events.WIN_HIGHLIGHT, function()
-  ui:style_define(ui.style_ids.CURSOR_PRIMARY, "keep_attribute")
+  ui:style_define(ui.style_ids.CURSOR_PRIMARY, "back:black,fore:white,keep_attribute")
 end)
 
 -- Every frame: curses hides the cursor again after a shell command

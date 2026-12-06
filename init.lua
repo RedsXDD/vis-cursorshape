@@ -29,7 +29,7 @@ vis.events.subscribe(
     function()
         ui:style_define(
             ui.style_ids.CURSOR_PRIMARY,
-            "back:default,fore:default,keep_attribute"
+            "back:black,fore:white,keep_attribute"
         )
     end
 )
